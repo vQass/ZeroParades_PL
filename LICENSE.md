@@ -41,3 +41,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Python i biblioteki (folder `python/`, tylko w pliku zip z Releases)
+
+Paczka zawiera niezmienionego, przenośnego Pythona z python.org (licencja PSF: `python/LICENSE.txt`) oraz biblioteki
+UnityPy, lz4, brotli, Pillow, attrs, fsspec i tpk_ar, z których pominięto moduły niepotrzebne instalatorowi.
+Każda pozostaje na własnej licencji - teksty są w `python/Lib/site-packages/*.dist-info/`.
